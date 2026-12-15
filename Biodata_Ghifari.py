@@ -3,7 +3,7 @@ print("Program Biodata Sederhana dengan Python")
 print("====================================")
 
 nama = "Ghifari Abid Robbany"
-hobi = "Fotografer, media digital & desaint grafi"
+hobi = "Desain Grafis"
 alamat = "Mungkid"
 kota = "Klaten"
 propinsi = "Jawa Tengah"
