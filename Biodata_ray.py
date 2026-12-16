@@ -1,2 +1,3 @@
 ﻿print('Nama: Ray')
-print('Hobi: Bermain Game dan Olahraga')
+print('Hobi: Coding dan Membaca')
+print('Status: Selesai Rebase')
